@@ -1,0 +1,1 @@
+Pentru un automat finit determinat /  nedeterminat si n cuvant dat, sa se decida daca acel cuvant apartine sau nu libajului recunoscut de automat.
