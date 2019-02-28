@@ -1,6 +1,6 @@
 Codul salveaza un automat si un cuvant. Salveaza muchiile fiecare stari intr-o matrice ( ex: edges[0][1] reprezinta muchia 1 a starii 0). Fiecare stare este o structura pentru care am salvat: numarul starii, numarul maxim de muchii al starii si valoarea de adevar daca starea este sau nu finala. Am presupun ca starea de inceput este starea 0. De asemenea, am considerat cuvantul vid ca fiind "#". 
 
-Programul are doua functii recursive. Una pentru automatele deterministe si una pentru cele nedeterministe. Ambele sunt recursive si returneaza "true" sau "false" daca cuvantul primit apartine limbajului.
+Programul are doua functii. Una pentru automatele deterministe si una pentru cele nedeterministe. Ambele sunt recursive si returneaza "true" sau "false" daca cuvantul primit apartine limbajului.
 
 Muchiile au fost salvate ca niste structuri ce contineau : starea de inceput a muchiei, starea de final, si litera cu care se ajunge in starea finala. Astfel am salvat o matrice de muchii ( de forma celei de mai sus ). Am apelat functia specifica (DFA pt automatele deterministe si NFA pt automantele nedeterministe) cu starea de inceput, cu toata matricea de muchii ( pentru a putea parcurge muchiile fiecarei stari la nevoie ) , cu acel cuvant citit , si cu un indice care indica litera pe care o verificam in iteratia curenta.
 
